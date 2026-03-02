@@ -13,6 +13,7 @@ import lombok.NoArgsConstructor;
 public class NotificationEvent {
     private UUID notificationId;
     private String userEmail;
+    private String customerName;
     private String eventType;
     private String referenceId;
     private Map<String, Object> metadata;

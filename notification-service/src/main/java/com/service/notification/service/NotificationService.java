@@ -41,6 +41,7 @@ public class NotificationService {
         NotificationEvent event = new NotificationEvent(
                 notification.getNotificationId(),
                 preference.getEmail(),
+                request.getCustomerName(),
                 request.getEventType(),
                 request.getReferenceId(),
                 request.getMetadata()
